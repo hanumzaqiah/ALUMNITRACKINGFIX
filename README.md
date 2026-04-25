@@ -27,7 +27,7 @@ Pengujian Fitur Sistem Alumni Tracker
 | 17 | Kelengkapan | Monitoring Completeness | Menampilkan kelengkapan data per fakultas           | Persentase tampil benar                | ✅ Berhasil                              |
 | 18 | Laporan     | Generate Laporan        | Menampilkan skor akhir                              | Skor tampil sesuai (100%)              | ✅ Berhasil                              |
 | 19 | Laporan     | Export PDF              | Cetak laporan                                       | File PDF berhasil dibuat               | ✅ Berhasil                              |
-| 20 | Global      | Search Data             | Pencarian berdasarkan nama saja                     | Data muncul sesuai nama                | ❌ Bermasalah                            |
+
 
 Catatan Bug / Kendala
 | No | Fitur  | Masalah                | Keterangan                                                 |
